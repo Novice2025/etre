@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Verbe Être - Um Guia Completo</title>
+    <!-- Google Fonts - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Define the custom colors in Tailwind config for easy use */
+        :root {
+            --dark-background: #141414;
+            --yellow-primary: #ffc700;
+            --red-accent: #E50914;
+            --green-accent: #22c55e;
+            --blue-accent: #3b82f6; 
+            --purple-accent: #8b5cf6;
+            --orange-accent: #f97316;
+            --teal-accent: #14b8a6;
+        }
+        
+        /* Custom glow effect for the header on hover */
+        .title-glow-hover:hover {
+            text-shadow: 0 0 5px var(--yellow-primary), 0 0 10px var(--yellow-primary), 0 0 15px var(--yellow-primary);
+            transition: text-shadow 0.3s ease-in-out;
+        }
+
+        /* Vertical bar for content blocks */
+        .content-block-orange::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 5px;
+            background-color: var(--orange-accent);
+            border-radius: 4px 0 0 4px;
+        }
+
+        .content-block-teal::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 5px;
+            background-color: var(--teal-accent);
+            border-radius: 4px 0 0 4px;
+        }
+
+        .content-block-purple::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 5px;
+            background-color: var(--purple-accent);
+            border-radius: 4px 0 0 4px;
+        }
+
+        .content-block-green::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 5px;
+            background-color: var(--green-accent);
+            border-radius: 4px 0 0 4px;
+        }
+        
+        .content-block-blue::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 5px;
+            background-color: var(--blue-accent);
+            border-radius: 4px 0 0 4px;
+        }
+
+        /* Hover effects for content blocks */
+        .content-block-hover:hover {
+            box-shadow: 0 0 15px var(--yellow-primary);
+            transition: box-shadow 0.3s ease-in-out;
+        }
+
+        /* Pulsing animation keyframes */
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+            50% {
+                transform: scale(1.05);
+                opacity: 0.8;
+            }
+        }
+        
+        /* Animated class for pulsing effect */
+        .pulse-text {
+            animation: pulse 1.5s infinite;
+        }
+    </style>
+</head>
+<body class="bg-[#141414] text-white font-sans p-8">
+
+    <!-- Header Section -->
+    <header class="text-center mb-16">
+        <h1 class="text-5xl font-bold text-[#ffc700] title-glow-hover pulse-text mb-2 md:text-6xl">Le Verbe Être <span class="text-lg italic text-gray-400"> (lê vérb etr)</span></h1>
+        <h2 class="text-xl text-white opacity-70 md:text-2xl">Un Guide Complet <span class="text-sm italic text-gray-400"> (an gid komple)</span></h2>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-4xl mx-auto space-y-8">
+
+        <!-- Introductory Section -->
+        <section class="p-6 rounded-xl border-2 border-[#f97316] bg-white bg-opacity-5 relative content-block-orange content-block-hover">
+            <h3 class="text-2xl font-bold mb-4 text-white">Qu'est-ce que ça veut dire? <span class="text-lg italic text-gray-400"> (kés ke sa vê dir?)</span> / O que significa?</h3>
+            <p class="text-lg leading-relaxed text-gray-200 mb-4">
+                <span class="font-bold text-[#ffc700]">En Français <span class="text-sm italic text-gray-400"> (an franse)</span>:</span> "Être <span class="text-sm italic text-gray-400"> (etr)</span>" est l'un des verbes les plus importants et les plus couramment utilisés en français. Il signifie "to be" en anglais et est un verbe fondamental pour construire des phrases. C'est la base de la grammaire française.
+            </p>
+            <p class="text-lg leading-relaxed text-gray-200">
+                <span class="font-bold text-[#ffc700]">Em português:</span> "Être" é um dos verbos mais importantes e mais utilizados em francês. Ele significa "ser" ou "estar" em português e é um verbo fundamental para construir frases. É a base da gramática francesa.
+            </p>
+        </section>
+
+        <!-- French-Portuguese Dictionary Section -->
+        <section class="p-6 rounded-xl border-2 border-[#14b8a6] bg-white bg-opacity-5 relative content-block-teal content-block-hover">
+            <h3 class="text-2xl font-bold mb-4 text-white">Dictionnaire français-portugais <span class="text-lg italic text-gray-400"> (diksyoner franse-português)</span> / Dicionário Francês-Português</h3>
+            <p class="text-lg leading-relaxed text-gray-200 mb-6">
+                <span class="font-bold text-[#ffc700]">Em português:</span> Aqui está um guia de tradução para todos os termos em francês utilizados neste site.
+            </p>
+            <div class="overflow-x-auto rounded-lg">
+                <table class="w-full text-left text-sm text-gray-400">
+                    <thead class="text-xs text-gray-100 uppercase bg-[#ffc700] bg-opacity-20">
+                        <tr>
+                            <th scope="col" class="px-6 py-3">
+                                Terme Français
+                            </th>
+                            <th scope="col" class="px-6 py-3">
+                                Tradução en Português
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">Le Verbe Être <span class="text-sm italic text-gray-400"> (lê vérb etr)</span></td>
+                            <td class="px-6 py-4">O verbo "ser" ou "estar"</td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">Un Guide Complet <span class="text-sm italic text-gray-400"> (an gid komple)</span></td>
+                            <td class="px-6 py-4">Um Guia Completo</td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">Qu'est-ce que ça veut dire? <span class="text-sm italic text-gray-400"> (kés ke sa vê dir?)</span></td>
+                            <td class="px-6 py-4">O que significa?</td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">En Français <span class="text-sm italic text-gray-400"> (an franse)</span></td>
+                            <td class="px-6 py-4">Em Francês</td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">Em português</td>
+                            <td class="px-6 py-4">Em Português</td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">Conjugaison au Présent <span class="text-sm italic text-gray-400"> (konjugeson o presan)</span></td>
+                            <td class="px-6 py-4">Conjugação no Presente</td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">Règles d'Utilisation <span class="text-sm italic text-gray-400"> (rêgl dü utilizasyõ)</span></td>
+                            <td class="px-6 py-4">Regras de Uso</td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">Identité et Description <span class="text-sm italic text-gray-400"> (idantité é deskripsion)</span></td>
+                            <td class="px-6 py-4">Identidade e Descrição</td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">Pour identifier... <span class="text-sm italic text-gray-400"> (pur idantifiêr...)</span></td>
+                            <td class="px-6 py-4">Para identificar ou descrever...</td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">Profession <span class="text-sm italic text-gray-400"> (profesyon)</span></td>
+                            <td class="px-6 py-4">Profissão</td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">Nationalité et Origine <span class="text-sm italic text-gray-400"> (nasyonality é orijin)</span></td>
+                            <td class="px-6 py-4">Nacionalidade e Origem</td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">État et Émotion <span class="text-sm italic text-gray-400"> (eta é emosion)</span></td>
+                            <td class="px-6 py-4">Estado e Emoção</td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">Temps <span class="text-sm italic text-gray-400"> (tan)</span></td>
+                            <td class="px-6 py-4">Tempo</td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">Lieu <span class="text-sm italic text-gray-400"> (liê)</span></td>
+                            <td class="px-6 py-4">Localização</td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">Conjugaison au Passé Composé <span class="text-sm italic text-gray-400"> (konjugeson o pasé komposé)</span></td>
+                            <td class="px-6 py-4">Conjugação no Passado Composto</td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">Être vs Avoir <span class="text-sm italic text-gray-400"> (etr versu avoir)</span></td>
+                            <td class="px-6 py-4">Ser vs Ter</td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">Règle d'Utilisation <span class="text-sm italic text-gray-400"> (rêgl dü utilizasyõ)</span></td>
+                            <td class="px-6 py-4">Regra de Uso</td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">Non <span class="text-sm italic text-gray-400"> (non)</span></td>
+                            <td class="px-6 py-4">Não</td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">Oui <span class="text-sm italic text-gray-400"> (uí)</span></td>
+                            <td class="px-6 py-4">Sim</td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">L'âge <span class="text-sm italic text-gray-400"> (láj)</span></td>
+                            <td class="px-6 py-4">A idade</td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">Les émotions <span class="text-sm italic text-gray-400"> (lé zemosyon)</span></td>
+                            <td class="px-6 py-4">As emoções</td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">Les possessions <span class="text-sm italic text-gray-400"> (lé posesyon)</span></td>
+                            <td class="px-6 py-4">As posses</td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">La nationalité <span class="text-sm italic text-gray-400"> (la nasyonality)</span></td>
+                            <td class="px-6 py-4">A nacionalidade</td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">C'est vs. Il est / Elle est <span class="text-sm italic text-gray-400"> (sé versus il é / el é)</span></td>
+                            <td class="px-6 py-4">Isso é vs. Ele é / Ela é</td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">Exercices <span class="text-sm italic text-gray-400"> (egzersees)</span></td>
+                            <td class="px-6 py-4">Exercícios</td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">Prochaine Question <span class="text-sm italic text-gray-400"> (prochen kestyon)</span></td>
+                            <td class="px-6 py-4">Próxima Pergunta</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Conjugation Section - Present -->
+        <section class="p-6 rounded-xl border-2 border-[#14b8a6] bg-white bg-opacity-5 relative content-block-teal content-block-hover">
+            <h3 class="text-2xl font-bold mb-4 text-white">Conjugaison au Présent <span class="text-lg italic text-gray-400"> (konjugeson o presan)</span> / Conjugação no Presente</h3>
+            <p class="text-lg leading-relaxed text-gray-200 mb-6">
+                <span class="font-bold text-[#ffc700]">Em português:</span> Aqui está a conjugação do verbo "être" no presente do indicativo.
+            </p>
+            <div class="space-y-4 text-gray-200 text-lg">
+                <p><span class="font-bold text-[#ffc700]">Je suis <span class="text-sm italic text-gray-400"> (jâ suí)</span></span> - Eu sou / Eu estou</p>
+                <p><span class="font-bold text-[#ffc700]">Tu es <span class="text-sm italic text-gray-400"> (tü é)</span></span> - Tu és / Tu estás</p>
+                <p><span class="font-bold text-[#ffc700]">Il / Elle / On est <span class="text-sm italic text-gray-400"> (il / él / on é)</span></span> - Ele / Ela / A gente é / está</p>
+                <p><span class="font-bold text-[#ffc700]">Nous sommes <span class="text-sm italic text-gray-400"> (nu somm)</span></span> - Nós somos / Nós estamos</p>
+                <p><span class="font-bold text-[#ffc700]">Vous êtes <span class="text-sm italic text-gray-400"> (vuz ét)</span></span> - Vocês são / Vocês estão</p>
+                <p><span class="font-bold text-[#ffc700]">Ils / Elles sont <span class="text-sm italic text-gray-400"> (il / él son)</span></span> - Eles / Elas são / Eles / Elas estão</p>
+            </div>
+        </section>
+
+        <!-- Conjugation Section - Past -->
+        <section class="p-6 rounded-xl border-2 border-[#3b82f6] bg-white bg-opacity-5 relative content-block-blue content-block-hover">
+            <h3 class="text-2xl font-bold mb-4 text-white">Conjugaison au Passé Composé <span class="text-lg italic text-gray-400"> (konjugeson o pasé komposé)</span> / Conjugação no Passado Composto</h3>
+            <p class="text-lg leading-relaxed text-gray-200 mb-4">
+                <span class="font-bold text-[#ffc700]">En Français <span class="text-sm italic text-gray-400"> (an franse)</span>:</span> Pour former le passé composé du verbe "être", on utilise l'auxiliaire **avoir <span class="text-sm italic text-gray-400"> (avoir)</span>**.
+            </p>
+            <p class="text-lg leading-relaxed text-gray-200 mb-6">
+                <span class="font-bold text-[#ffc700]">Em português:</span> Para formar o passado composto do verbo "être", usamos o verbo auxiliar **avoir**.
+            </p>
+            <div class="space-y-4 text-gray-200 text-lg">
+                <p><span class="font-bold text-[#ffc700]">J'ai été <span class="text-sm italic text-gray-400"> (jê eté)</span></span> - Eu fui / Eu estive</p>
+                <p><span class="font-bold text-[#ffc700]">Tu as été <span class="text-sm italic text-gray-400"> (tü a eté)</span></span> - Tu foste / Tu estiveste</p>
+                <p><span class="font-bold text-[#ffc700]">Il / Elle / On a été <span class="text-sm italic text-gray-400"> (il / él / on a eté)</span></span> - Ele / Ela / A gente foi / esteve</p>
+                <p><span class="font-bold text-[#ffc700]">Nous avons été <span class="text-sm italic text-gray-400"> (nu zavon eté)</span></span> - Nós fomos / Nós estivemos</p>
+                <p><span class="font-bold text-[#ffc700]">Vous avez été <span class="text-sm italic text-gray-400"> (vuz avé eté)</span></span> - Vocês foram / Vocês estiveram</p>
+                <p><span class="font-bold text-[#ffc700]">Ils / Elles ont été <span class="text-sm italic text-gray-400"> (il / él zont eté)</span></span> - Eles / Elas foram / Eles / Elas estiveram</p>
+            </div>
+            <div class="mt-8 space-y-4">
+                <h4 class="text-xl font-bold text-[#ffc700]">Exemplos:</h4>
+                <ul class="list-disc list-inside text-gray-200 space-y-2">
+                    <li>**J'ai été <span class="text-sm italic text-gray-400"> (jê eté)</span>** à Paris l'année dernière. (Eu fui a Paris no ano passado.)</li>
+                    <li>**Tu as été <span class="text-sm italic text-gray-400"> (tü a eté)</span>** très gentil. (Tu foste muito gentil.)</li>
+                    <li>**Il a été <span class="text-sm italic text-gray-400"> (il a eté)</span>** mon professeur. (Ele foi meu professor.)</li>
+                    <li>**Nous avons été <span class="text-sm italic text-gray-400"> (nu zavon eté)</span>** amis pendant des années. (Nós fomos amigos por anos.)</li>
+                    <li>**Vous avez été <span class="text-sm italic text-gray-400"> (vuz avé eté)</span>** très calmes pendant la réunion. (Vocês estiveram muito calmos durante a reunião.)</li>
+                    <li>**Elles ont été <span class="text-sm italic text-gray-400"> (él zont eté)</span>** surprises par la nouvelle. (Elas ficaram surpresas com a notícia.)</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Usage Rules Section -->
+        <section class="p-6 rounded-xl border-2 border-[#8b5cf6] bg-white bg-opacity-5 relative content-block-purple content-block-hover">
+            <h3 class="text-2xl font-bold mb-4 text-white">Règles d'Utilisation <span class="text-lg italic text-gray-400"> (rêgl dü utilizasyõ)</span> / Regras de Uso</h3>
+            <p class="text-lg leading-relaxed text-gray-200 mb-4">
+                <span class="font-bold text-[#ffc700]">En Français <span class="text-sm italic text-gray-400"> (an franse)</span>:</span> Le verbe "être <span class="text-sm italic text-gray-400"> (etr)</span>" est utilisé pour de nombreuses fonctions. / <span class="font-bold text-[#ffc700]">Em português:</span> O verbo "être" é usado para muitas funções.
+            </p>
+            <div class="space-y-8">
+                <!-- Rule 1: Identity & Description -->
+                <div>
+                    <h4 class="text-xl font-bold mb-2 text-[#ffc700]">1. Identité et Description <span class="text-sm italic text-gray-400"> (idantité é deskripsion)</span> / Identidade e Descrição</h4>
+                    <p class="text-lg leading-relaxed text-gray-200 mb-4">
+                        <span class="font-bold">Pour identifier ou décrire une personne ou une chose. <span class="text-sm italic text-gray-400"> (pur idantifiêr u dekrír ün pèrson u ün chos)</span></span>
+                        <br>
+                        <span class="text-sm italic opacity-75">Para identificar ou descrever uma pessoa ou coisa.</span>
+                    </p>
+                    <ul class="list-disc list-inside text-gray-200 space-y-2">
+                        <li>**Il est <span class="text-sm italic text-gray-400"> (il é)</span>** mon père. (Ele é meu pai.)</li>
+                        <li>**Elle est <span class="text-sm italic text-gray-400"> (el é)</span>** ma sœur. (Ela é minha irmã.)</li>
+                        <li>**Je suis <span class="text-sm italic text-gray-400"> (jâ suí)</span>** un étudiant. (Eu sou um estudante.)</li>
+                        <li>**Nous sommes <span class="text-sm italic text-gray-400"> (nu somm)</span>** des amis. (Nós somos amigos.)</li>
+                        <li>**Vous êtes <span class="text-sm italic text-gray-400"> (vuz ét)</span>** très gentils. (Vocês são muito gentis.)</li>
+                        <li>**Ils sont <span class="text-sm italic text-gray-400"> (il son)</span>** très beaux. (Eles são muito bonitos.)</li>
+                    </ul>
+                </div>
+                <!-- Rule 2: Profession -->
+                <div>
+                    <h4 class="text-xl font-bold mb-2 text-[#ffc700]">2. Profession <span class="text-sm italic text-gray-400"> (profesyon)</span> / Profissão</h4>
+                    <p class="text-lg leading-relaxed text-gray-200 mb-4">
+                        <span class="font-bold">Pour indiquer la profession. <span class="text-sm italic text-gray-400"> (pur andiké la profesyon)</span></span>
+                        <br>
+                        <span class="text-sm italic opacity-75">Para indicar a profissão.</span>
+                    </p>
+                    <ul class="list-disc list-inside text-gray-200 space-y-2">
+                        <li>**Je suis <span class="text-sm italic text-gray-400"> (jâ suí)</span>** professeur. (Eu sou professor.)</li>
+                        <li>**Tu es <span class="text-sm italic text-gray-400"> (tü é)</span>** médecin. (Tu és médico.)</li>
+                        <li>**Elle est <span class="text-sm italic text-gray-400"> (el é)</span>** avocate. (Ela é advogada.)</li>
+                        <li>**Nous sommes <span class="text-sm italic text-gray-400"> (nu somm)</span>** ingénieurs. (Nós somos engenheiros.)</li>
+                        <li>**Vous êtes <span class="text-sm italic text-gray-400"> (vuz ét)</span>** journalistes. (Vocês são jornalistas.)</li>
+                        <li>**Ils sont <span class="text-sm italic text-gray-400"> (il son)</span>** chanteurs. (Eles são cantores.)</li>
+                    </ul>
+                </div>
+                <!-- Rule 3: Nationality & Origin -->
+                <div>
+                    <h4 class="text-xl font-bold mb-2 text-[#ffc700]">3. Nationalité et Origine <span class="text-sm italic text-gray-400"> (nasyonality é orijin)</span> / Nacionalidade e Origem</h4>
+                    <p class="text-lg leading-relaxed text-gray-200 mb-4">
+                        <span class="font-bold">Pour exprimer la nationalité ou l'origine. <span class="text-sm italic text-gray-400"> (pur expresimêr la nasyonality u lorijin)</span></span>
+                        <br>
+                        <span class="text-sm italic opacity-75">Para expressar a nacionalidade ou a origem.</span>
+                    </p>
+                    <ul class="list-disc list-inside text-gray-200 space-y-2">
+                        <li>**Je suis <span class="text-sm italic text-gray-400"> (jâ suí)</span>** brésilien. (Eu sou brasileiro.)</li>
+                        <li>**Elle est <span class="text-sm italic text-gray-400"> (el é)</span>** française. (Ela é francesa.)</li>
+                        <li>**Nous sommes <span class="text-sm italic text-gray-400"> (nu somm)</span>** américains. (Nós somos americanos.)</li>
+                        <li>**Vous êtes <span class="text-sm italic text-gray-400"> (vuz ét)</span>** de Paris. (Vocês são de Paris.)</li>
+                        <li>**Il est <span class="text-sm italic text-gray-400"> (il é)</span>** d'origine italienne. (Ele é de origem italiana.)</li>
+                        <li>**Elles sont <span class="text-sm italic text-gray-400"> (él son)</span>** de Rio de Janeiro. (Elas são do Rio de Janeiro.)</li>
+                    </ul>
+                </div>
+                <!-- Rule 4: State of Being & Emotion -->
+                <div>
+                    <h4 class="text-xl font-bold mb-2 text-[#ffc700]">4. État et Émotion <span class="text-sm italic text-gray-400"> (eta é emosion)</span> / Estado e Emoção</h4>
+                    <p class="text-lg leading-relaxed text-gray-200 mb-4">
+                        <span class="font-bold">Pour décrire un état temporaire ou une émotion. <span class="text-sm italic text-gray-400"> (pur dekrír an eta tamporêr u ún emosion)</span></span>
+                        <br>
+                        <span class="text-sm italic opacity-75">Para descrever um estado temporário ou uma emoção.</span>
+                    </p>
+                    <ul class="list-disc list-inside text-gray-200 space-y-2">
+                        <li>**Je suis <span class="text-sm italic text-gray-400"> (jâ suí)</span>** fatigué. (Eu estou cansado.)</li>
+                        <li>**Tu es <span class="text-sm italic text-gray-400"> (tü é)</span>** content. (Tu estás contente.)</li>
+                        <li>**Elle est <span class="text-sm italic text-gray-400"> (el é)</span>** malade. (Ela está doente.)</li>
+                        <li>**Nous sommes <span class="text-sm italic text-gray-400"> (nu somm)</span>** tristes. (Nós estamos tristes.)</li>
+                        <li>**Vous êtes <span class="text-sm italic text-gray-400"> (vuz ét)</span>** en colère. (Vocês estão com raiva.)</li>
+                        <li>**Ils sont <span class="text-sm italic text-gray-400"> (il son)</span>** excités. (Eles estão animados.)</li>
+                    </ul>
+                </div>
+                <!-- Rule 5: Time -->
+                <div>
+                    <h4 class="text-xl font-bold mb-2 text-[#ffc700]">5. Temps <span class="text-sm italic text-gray-400"> (tan)</span> / Tempo</h4>
+                    <p class="text-lg leading-relaxed text-gray-200 mb-4">
+                        <span class="font-bold">Pour indiquer l'heure. <span class="text-sm italic text-gray-400"> (pur andiké lêr)</span></span>
+                        <br>
+                        <span class="text-sm italic opacity-75">Para indicar a hora.</span>
+                    </p>
+                    <ul class="list-disc list-inside text-gray-200 space-y-2">
+                        <li>**Il est <span class="text-sm italic text-gray-400"> (il é)</span>** midi. (É meio-dia.)</li>
+                        <li>**Il est <span class="text-sm italic text-gray-400"> (il é)</span>** minuit. (É meia-noite.)</li>
+                        <li>**Il est <span class="text-sm italic text-gray-400"> (il é)</span>** 15 heures. (São 15 horas.)</li>
+                        <li>**Il est <span class="text-sm italic text-gray-400"> (il é)</span>** 8h30. (São 8h30.)</li>
+                        <li>**Il est <span class="text-sm italic text-gray-400"> (il é)</span>** tôt. (É cedo.)</li>
+                        <li>**Il est <span class="text-sm italic text-gray-400"> (il é)</span>** tard. (É tarde.)</li>
+                    </ul>
+                </div>
+                <!-- Rule 6: Location -->
+                <div>
+                    <h4 class="text-xl font-bold mb-2 text-[#ffc700]">6. Lieu <span class="text-sm italic text-gray-400"> (liê)</span> / Localização</h4>
+                    <p class="text-lg leading-relaxed text-gray-200 mb-4">
+                        <span class="font-bold">Pour indiquer la position ou l'emplacement. <span class="text-sm italic text-gray-400"> (pur andiké la pozisyon u lampleman)</span></span>
+                        <br>
+                        <span class="text-sm italic opacity-75">Para indicar a posição ou a localização.</span>
+                    </p>
+                    <ul class="list-disc list-inside text-gray-200 space-y-2">
+                        <li>**Je suis <span class="text-sm italic text-gray-400"> (jâ suí)</span>** à la maison. (Eu estou em casa.)</li>
+                        <li>**Il est <span class="text-sm italic text-gray-400"> (il é)</span>** à l'école. (Ele está na escola.)</li>
+                        <li>**Nous sommes <span class="text-sm italic text-gray-400"> (nu somm)</span>** en France. (Nós estamos na França.)</li>
+                        <li>**Ils sont <span class="text-sm italic text-gray-400"> (il son)</span>** au cinéma. (Eles estão no cinema.)</li>
+                        <li>**Elle est <span class="text-sm italic text-gray-400"> (el é)</span>** sur le bureau. (Ela está na mesa.)</li>
+                        <li>**Vous êtes <span class="text-sm italic text-gray-400"> (vuz ét)</span>** au parc. (Vocês estão no parque.)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Comparative Table Section: Être vs Avoir -->
+        <section class="p-6 rounded-xl border-2 border-[#3b82f6] bg-white bg-opacity-5 relative content-block-blue content-block-hover">
+            <h3 class="text-2xl font-bold mb-4 text-white">Être <span class="text-lg italic text-gray-400"> (etr)</span> vs Avoir <span class="text-lg italic text-gray-400"> (avoir)</span></h3>
+            <p class="text-lg leading-relaxed text-gray-200 mb-6">
+                <span class="font-bold text-[#ffc700]">Em português:</span> O verbo **Avoir** (ter) é o segundo verbo mais importante em francês. Saiba quando usar **Être** ou **Avoir**.
+            </p>
+            <div class="overflow-x-auto rounded-lg">
+                <table class="w-full text-left text-sm text-gray-400">
+                    <thead class="text-xs text-gray-100 uppercase bg-[#ffc700] bg-opacity-20">
+                        <tr>
+                            <th scope="col" class="px-6 py-3">
+                                Règle d'Utilisation <span class="text-sm italic text-gray-400"> (rêgl dü utilizasyõ)</span>
+                            </th>
+                            <th scope="col" class="px-6 py-3">
+                                Être <span class="text-sm italic text-gray-400"> (etr)</span>
+                            </th>
+                            <th scope="col" class="px-6 py-3">
+                                Avoir <span class="text-sm italic text-gray-400"> (avoir)</span>
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                                L'âge <span class="text-sm italic text-gray-400"> (láj)</span> (Idade)
+                            </td>
+                            <td class="px-6 py-4">
+                                Non <span class="text-sm italic text-gray-400"> (non)</span> (Não)
+                            </td>
+                            <td class="px-6 py-4 font-bold text-[#ffc700]">
+                                Oui <span class="text-sm italic text-gray-400"> (uí)</span> (Sim)
+                            </td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                                Les émotions <span class="text-sm italic text-gray-400"> (lé zemosyon)</span> (Emoções)
+                            </td>
+                            <td class="px-6 py-4 font-bold text-[#ffc700]">
+                                Oui <span class="text-sm italic text-gray-400"> (uí)</span> (Sim)
+                            </td>
+                            <td class="px-6 py-4">
+                                Non <span class="text-sm italic text-gray-400"> (non)</span> (Não)
+                            </td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50 border-b border-gray-700">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                                Les possessions <span class="text-sm italic text-gray-400"> (lé posesyon)</span> (Posses)
+                            </td>
+                            <td class="px-6 py-4">
+                                Non <span class="text-sm italic text-gray-400"> (non)</span> (Não)
+                            </td>
+                            <td class="px-6 py-4 font-bold text-[#ffc700]">
+                                Oui <span class="text-sm italic text-gray-400"> (uí)</span> (Sim)
+                            </td>
+                        </tr>
+                        <tr class="bg-gray-800 bg-opacity-50">
+                            <td class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                                La nationalité <span class="text-sm italic text-gray-400"> (la nasyonality)</span> (Nacionalidade)
+                            </td>
+                            <td class="px-6 py-4 font-bold text-[#ffc700]">
+                                Oui <span class="text-sm italic text-gray-400"> (uí)</span> (Sim)
+                            </td>
+                            <td class="px-6 py-4">
+                                Non <span class="text-sm italic text-gray-400"> (non)</span> (Não)
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- New Section: C'est vs. Il est / Elle est -->
+        <section class="p-6 rounded-xl border-2 border-[#22c55e] bg-white bg-opacity-5 relative content-block-green content-block-hover">
+            <h3 class="text-2xl font-bold mb-4 text-white">C'est <span class="text-lg italic text-gray-400"> (sé)</span> vs. Il est <span class="text-lg italic text-gray-400"> (il é)</span> / Elle est <span class="text-lg italic text-gray-400"> (el é)</span></h3>
+            <p class="text-lg leading-relaxed text-gray-200 mb-4">
+                <span class="font-bold text-[#ffc700]">En Français <span class="text-sm italic text-gray-400"> (an franse)</span>:</span> "C'est" est une expression fondamentale, souvent utilisée avec un nom. "Il est / Elle est" est utilisé pour décrire avec un adjectif.
+            </p>
+            <p class="text-lg leading-relaxed text-gray-200 mb-6">
+                <span class="font-bold text-[#ffc700]">Em português:</span> **C'est** é uma expressão fundamental, geralmente usada com um substantivo. **Il est / Elle est** é usado para descrever com um adjetivo.
+            </p>
+            <div class="space-y-4">
+                <div class="bg-gray-800 p-4 rounded-lg">
+                    <h4 class="font-bold text-[#ffc700]">Exemplos com C'est:</h4>
+                    <ul class="list-disc list-inside text-gray-200 mt-2">
+                        <li>**C'est <span class="text-sm italic text-gray-400"> (sé)</span>** mon ami. (É meu amigo.)</li>
+                        <li>**C'est <span class="text-sm italic text-gray-400"> (sé)</span>** une bonne idée. (É uma boa ideia.)</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-800 p-4 rounded-lg">
+                    <h4 class="font-bold text-[#ffc700]">Exemplos com Il est / Elle est:</h4>
+                    <ul class="list-disc list-inside text-gray-200 mt-2">
+                        <li>**Il est <span class="text-sm italic text-gray-400"> (il é)</span>** grand. (Ele é alto.)</li>
+                        <li>**Elle est <span class="text-sm italic text-gray-400"> (el é)</span>** française. (Ela é francesa.)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Exercises Section -->
+        <section class="p-6 rounded-xl border-2 border-[#22c55e] bg-white bg-opacity-5 relative content-block-green content-block-hover">
+            <h3 class="text-2xl font-bold mb-4 text-white">Exercices <span class="text-lg italic text-gray-400"> (egzersees)</span> / Exercícios</h3>
+            <p class="text-lg leading-relaxed text-gray-200 mb-4">
+                Choisissez la forme correcte du verbe "être" pour chaque phrase. / Escolha a forma correta do verbo "être" para cada frase.
+            </p>
+
+            <div id="quiz-container" class="space-y-6">
+                <!-- Quiz will be rendered here by JavaScript -->
+            </div>
+            
+            <div id="quiz-feedback" class="text-center text-lg mt-4 font-bold"></div>
+            
+            <div class="mt-8 flex justify-center">
+                <button id="next-question" class="px-6 py-3 bg-[#ffc700] text-black font-bold rounded-lg shadow-lg hover:shadow-xl transition-shadow transform hover:scale-105 duration-200">
+                    Prochaine Question <span class="text-sm italic text-gray-400"> (prochen kestyon)</span>
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const quizContainer = document.getElementById('quiz-container');
+            const nextButton = document.getElementById('next-question');
+            const feedbackElement = document.getElementById('quiz-feedback');
+            
+            let currentQuestionIndex = 0;
+            let score = 0;
+
+            const quizQuestions = [
+                {
+                    question: "Je ___ fatigué.",
+                    options: ["suis", "est", "sommes"],
+                    answer: "suis"
+                },
+                {
+                    question: "Nous ___ dans le parc.",
+                    options: ["sont", "sommes", "êtes"],
+                    answer: "sommes"
+                },
+                {
+                    question: "Elle ___ avocate.",
+                    options: ["est", "êtes", "suis"],
+                    answer: "est"
+                },
+                {
+                    question: "Vous ___ de France.",
+                    options: ["est", "sont", "êtes"],
+                    answer: "êtes"
+                },
+                {
+                    question: "Ils ___ tristes.",
+                    options: ["sont", "êtes", "est"],
+                    answer: "sont"
+                },
+                {
+                    question: "___ 10 heures.",
+                    options: ["Vous êtes", "Il est", "Tu es"],
+                    answer: "Il est"
+                },
+                {
+                    question: "Mon ami et moi, nous ___ à la maison.",
+                    options: ["sommes", "êtes", "sont"],
+                    answer: "sommes"
+                },
+                {
+                    question: "Tu ___ professeur?",
+                    options: ["es", "est", "sommes"],
+                    answer: "es"
+                }
+            ];
+
+            function renderQuestion() {
+                if (currentQuestionIndex >= quizQuestions.length) {
+                    showFinalScore();
+                    return;
+                }
+
+                const currentQuestionData = quizQuestions[currentQuestionIndex];
+                
+                quizContainer.innerHTML = `
+                    <div class="bg-gray-800 p-6 rounded-lg shadow-lg">
+                        <p class="text-lg font-semibold mb-4 text-[#ffc700]">${currentQuestionData.question}</p>
+                        <div class="space-y-4">
+                            ${currentQuestionData.options.map((option, index) => `
+                                <button class="w-full px-4 py-2 rounded-md bg-gray-700 text-white font-medium hover:bg-gray-600 transition-colors" data-option="${option}">
+                                    ${option}
+                                </button>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+                
+                document.querySelectorAll('#quiz-container button').forEach(button => {
+                    button.addEventListener('click', handleAnswer);
+                });
+
+                nextButton.style.display = 'none';
+                feedbackElement.textContent = '';
+            }
+
+            function handleAnswer(event) {
+                const selectedOption = event.target.dataset.option;
+                const correctAnswer = quizQuestions[currentQuestionIndex].answer;
+                
+                document.querySelectorAll('#quiz-container button').forEach(button => {
+                    button.disabled = true;
+                    if (button.dataset.option === correctAnswer) {
+                        button.classList.add('bg-green-600', 'hover:bg-green-600');
+                    } else if (button.dataset.option === selectedOption) {
+                        button.classList.add('bg-red-600', 'hover:bg-red-600');
+                    }
+                });
+
+                if (selectedOption === correctAnswer) {
+                    score++;
+                    feedbackElement.innerHTML = '<i class="fas fa-check-circle text-green-500 mr-2"></i> Correcto!';
+                } else {
+                    feedbackElement.innerHTML = `<i class="fas fa-times-circle text-red-500 mr-2"></i> Incorreto. A resposta correta é: **${correctAnswer}**`;
+                }
+
+                nextButton.style.display = 'block';
+                nextButton.onclick = () => {
+                    currentQuestionIndex++;
+                    renderQuestion();
+                };
+            }
+
+            function showFinalScore() {
+                quizContainer.innerHTML = `
+                    <div class="text-center p-8 bg-gray-800 rounded-lg shadow-lg">
+                        <h4 class="text-2xl font-bold text-[#ffc700] mb-4">Quiz Terminado!</h4>
+                        <p class="text-lg text-gray-200">Sua pontuação final é ${score} de ${quizQuestions.length}.</p>
+                    </div>
+                `;
+                feedbackElement.textContent = '';
+                nextButton.style.display = 'none';
+            }
+
+            // Start the quiz
+            renderQuestion();
+        });
+    </script>
+</body>
+</html>
